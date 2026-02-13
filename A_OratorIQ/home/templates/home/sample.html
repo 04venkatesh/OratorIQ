@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<title>Signup — OratorIQ</title>
+</head>
+
+<body class="bg-[#070B14] flex justify-center items-center h-screen text-white">
+
+<div class="bg-white/5 p-10 rounded-2xl w-[400px] border border-white/10">
+
+<h2 class="text-3xl font-bold mb-6 text-center">
+Create Your Account
+</h2>
+
+<form method="POST">
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button class="w-full mt-4 bg-blue-500 py-3 rounded-lg font-bold hover:bg-blue-600">
+Sign Up
+</button>
+
+</form>
+
+<p class="text-center mt-6 text-gray-400">
+Already have an account?
+<a href="{% url 'accounts:login' %}" class="text-blue-400">Login</a>
+</p>
+
+</div>
+
+</body>
+</html>
